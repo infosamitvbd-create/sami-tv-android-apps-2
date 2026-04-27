@@ -1,0 +1,6 @@
+{
+  "name": "SamiTV Live",
+  "description": "Live streaming application featuring SamiTV HLS stream with a custom splash screen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

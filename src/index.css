@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@import "video.js/dist/video-js.css";
+
+body {
+  @apply bg-black overflow-hidden;
+}
+
+/* Custom Video.js styles for full screen feel */
+.vjs-fullscreen-control, .vjs-error-display {
+  display: none !important;
+}
+
+.video-js.vjs-fill {
+  width: 100% !important;
+  height: 100% !important;
+}
